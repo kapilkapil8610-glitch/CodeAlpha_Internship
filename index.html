@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meri Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="text-align: center;">Meri Photo Gallery</h1>
+    <div class="gallery">
+        <img src="Pictures/kapil1.jpg" alt="Photo 1" onclick="openImage(this.src)">
+        <img src="Pictures/kapil2.jpeg" alt="Photo 2" onclick="openImage(this.src)">
+        <img src="Pictures/kapil3.jpeg" alt="Photo 3" onclick="openImage(this.src)">
+    </div>
+
+    <div id="lightbox" onclick="this.style.display='none'">
+        <img id="lightbox-img" src="" alt="Zoomed View">
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
